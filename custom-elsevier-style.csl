@@ -1,30 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
-<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0">
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0">
   <info>
     <title>Custom Elsevier Numeric Simple</title>
-    <id>http://www.zotero.org/styles/custom-elsevier-numeric</id>
-    <updated>2026-01-01T00:00:00+00:00</updated>
+    <id>http://www.zotero.org/styles/custom-elsevier-numeric-simple</id>
+    <link href="http://www.zotero.org/styles/custom-elsevier-numeric-simple" rel="self"/>
+    <author>
+      <name>Rahma Custom Style</name>
+    </author>
+    <category citation-format="numeric"/>
+    <updated>2026-03-09T00:00:00+00:00</updated>
   </info>
 
   <citation collapse="citation-number">
-    <layout prefix="[" suffix="]" delimiter=",">
+    <layout prefix="[" suffix="]" delimiter=", ">
       <text variable="citation-number"/>
     </layout>
   </citation>
 
-  <bibliography second-field-align="flush">
+  <bibliography entry-spacing="0" second-field-align="flush">
     <layout>
       <text variable="citation-number" prefix="[" suffix="] "/>
-
       <names variable="author" delimiter=", ">
-        <name initialize-with="." name-as-sort-order="all"/>
+        <name initialize-with=". " sort-separator=", " name-as-sort-order="first"/>
       </names>
-
       <text variable="title" prefix=", " suffix=", "/>
-      <text variable="container-title"/>
-      <text variable="volume" prefix=", Vol. "/>
+      <text variable="container-title" suffix=""/>
+      <text variable="volume" prefix=", Vol. " suffix=""/>
       <date variable="issued">
-        <date-part name="year" prefix=", "/>
+        <date-part name="year" prefix=", " suffix=""/>
       </date>
       <text variable="page" prefix=", pp. " suffix="."/>
     </layout>
